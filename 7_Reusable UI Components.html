@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Reusable UI Components</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    background:#f4f4f4;
+    padding:20px;
+}
+
+/* Navbar */
+.navbar{
+    background:#2c3e50;
+    color:white;
+    padding:15px 20px;
+    border-radius:8px;
+    margin-bottom:20px;
+}
+
+.navbar h2{
+    display:inline;
+}
+
+/* Buttons */
+.btn{
+    padding:10px 20px;
+    border:none;
+    border-radius:5px;
+    cursor:pointer;
+    color:white;
+    margin:5px;
+}
+
+.btn-primary{
+    background:#3498db;
+}
+
+.btn-success{
+    background:#2ecc71;
+}
+
+.btn-danger{
+    background:#e74c3c;
+}
+
+/* Card */
+.card{
+    background:white;
+    padding:20px;
+    border-radius:10px;
+    box-shadow:0 2px 5px rgba(0,0,0,0.1);
+    margin-top:20px;
+}
+
+.card h3{
+    margin-bottom:10px;
+}
+
+/* Input Field */
+.form-group{
+    margin-top:15px;
+}
+
+.form-group label{
+    display:block;
+    margin-bottom:5px;
+    font-weight:bold;
+}
+
+.form-group input{
+    width:100%;
+    padding:10px;
+    border:1px solid #ccc;
+    border-radius:5px;
+}
+
+/* Alert Messages */
+.alert{
+    padding:15px;
+    border-radius:5px;
+    margin-top:15px;
+    color:white;
+}
+
+.alert-success{
+    background:#27ae60;
+}
+
+.alert-warning{
+    background:#f39c12;
+}
+
+.alert-danger{
+    background:#c0392b;
+}
+
+/* Badge */
+.badge{
+    display:inline-block;
+    padding:5px 10px;
+    border-radius:20px;
+    color:white;
+    font-size:12px;
+}
+
+.badge-primary{
+    background:#3498db;
+}
+
+.badge-success{
+    background:#2ecc71;
+}
+
+.badge-danger{
+    background:#e74c3c;
+}
+</style>
+</head>
+<body>
+
+<!-- Navbar -->
+<div class="navbar">
+    <h2>UI Components Library</h2>
+</div>
+
+<!-- Buttons -->
+<h3>Buttons</h3>
+<button class="btn btn-primary">Primary</button>
+<button class="btn btn-success">Success</button>
+<button class="btn btn-danger">Danger</button>
+
+<!-- Card -->
+<div class="card">
+    <h3>Card Component</h3>
+    <p>This is a reusable card component.</p>
+</div>
+
+<!-- Form Input -->
+<div class="card">
+    <h3>Input Component</h3>
+
+    <div class="form-group">
+        <label>Username</label>
+        <input type="text" placeholder="Enter username">
+    </div>
+</div>
+
+<!-- Alerts -->
+<div class="alert alert-success">
+    Success! Data saved successfully.
+</div>
+
+<div class="alert alert-warning">
+    Warning! Check your input.
+</div>
+
+<div class="alert alert-danger">
+    Error! Something went wrong.
+</div>
+
+<!-- Badges -->
+<div style="margin-top:20px;">
+    <span class="badge badge-primary">New</span>
+    <span class="badge badge-success">Active</span>
+    <span class="badge badge-danger">Blocked</span>
+</div>
+
+</body>
+</html>
